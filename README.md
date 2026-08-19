@@ -16,7 +16,9 @@ DeepSeek Harness（DSH）开源一周内涌出近七千个社区插件，其中�
 
 ![卡片网格](docs/screenshot-grid.jpg)
 
-![详情页](docs/screenshot-detail.jpg)
+![梁文锋滑块皮肤详情页](docs/screenshot-liang.jpg)
+
+![深海女仆工坊详情页](docs/screenshot-whale.jpg)
 
 ## 技术
 
