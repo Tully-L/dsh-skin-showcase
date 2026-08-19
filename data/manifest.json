@@ -1,0 +1,419 @@
+[
+  {
+    "id": "dsh-ads",
+    "repo": "Nagi-ovo/dsh-ads",
+    "url": "https://github.com/Nagi-ovo/dsh-ads",
+    "stars": 505,
+    "license": "BSD-3-Clause",
+    "description": "把 DSH 变成 2005 年门户网站：整活广告、假小游戏、跑分排行榜、贪玩蓝鲸横幅",
+    "category": "retro",
+    "verified": true,
+    "lastUpdated": "2026-08-18T01:28:47Z",
+    "local": true,
+    "images": [
+      "previews2/dsh-ads.jpg",
+      "previews3/dsh-ads_1.jpg",
+      "previews3/dsh-ads_2.jpg",
+      "previews3/dsh-ads_3.jpg"
+    ],
+    "accent": "#ff4136"
+  },
+  {
+    "id": "dsh-qq2006",
+    "repo": "LaplaceYoung/dsh-qq2006",
+    "url": "https://github.com/LaplaceYoung/dsh-qq2006",
+    "stars": 18,
+    "license": "MIT",
+    "description": "DSH 的 QQ2006 皮肤插件：注册 qq2006 主题、镜像 body[data-ds-skin]、全局皮肤表与完整素材",
+    "category": "retro",
+    "verified": true,
+    "lastUpdated": "2026-08-15T07:28:27Z",
+    "local": true,
+    "images": [
+      "previews3/dsh-qq2006_3.jpg",
+      "previews3/dsh-qq2006_2.jpg",
+      "previews3/dsh-qq2006_1.jpg"
+    ],
+    "accent": "#12b7f5"
+  },
+  {
+    "id": "dsh-deepcel",
+    "repo": "Small-tailqwq/dsh-deepcel",
+    "url": "https://github.com/Small-tailqwq/dsh-deepcel",
+    "stars": 11,
+    "license": "none",
+    "description": "一款模仿 Excel 的 DSH 皮肤",
+    "category": "retro",
+    "verified": true,
+    "lastUpdated": "2026-08-13T13:02:10Z",
+    "images": [
+      "previews2/dsh-deepcel.jpg",
+      "previews3/dsh-deepcel_1.jpg"
+    ],
+    "accent": "#217346"
+  },
+  {
+    "id": "dsh-qq2007-skin",
+    "repo": "LeemanCheung/dsh-qq2007-skin",
+    "url": "https://github.com/LeemanCheung/dsh-qq2007-skin",
+    "stars": 3,
+    "license": "MIT",
+    "description": "QQ 2007 风格复古即时通讯皮肤，完整窗框还原",
+    "category": "retro",
+    "verified": true,
+    "lastUpdated": "2026-08-15T15:29:01Z",
+    "local": true,
+    "images": [
+      "previews2/dsh-qq2007-skin.jpg"
+    ],
+    "accent": "#2aa4f4"
+  },
+  {
+    "id": "dsh-plugin-wukong",
+    "repo": "Gandufu/dsh-plugin",
+    "url": "https://github.com/Gandufu/dsh-plugin",
+    "stars": 1,
+    "license": "none",
+    "description": "齐天大圣双主题皮肤，支持亮暗模式、响应式布局与热插拔",
+    "category": "retro",
+    "verified": true,
+    "lastUpdated": "2026-08-14T04:13:50Z",
+    "local": true,
+    "images": [
+      "previews2/dsh-plugin-wukong.jpg",
+      "previews3/dsh-plugin-wukong_1.jpg"
+    ],
+    "accent": "#d4380d"
+  },
+  {
+    "id": "dsh-deep-whale",
+    "repo": "Small-tailqwq/dsh-deep-whale",
+    "url": "https://github.com/Small-tailqwq/dsh-deep-whale",
+    "stars": 1411,
+    "license": "CC BY-NC-SA 4.0",
+    "description": "鲸鱼娘皮肤系列（深海女仆工坊 maid-atelier）",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-19T04:16:57Z",
+    "local": true,
+    "images": [
+      "previews2/dsh-deep-whale.jpg",
+      "previews3/dsh-deep-whale_2.jpg"
+    ],
+    "accent": "#c5a468"
+  },
+  {
+    "id": "dsh-xiaoyao-skins",
+    "repo": "147228/dsh-xiaoyao-skins",
+    "url": "https://github.com/147228/dsh-xiaoyao-skins",
+    "stars": 24,
+    "license": "other",
+    "description": "夕小瑶 × DSH Web 皮肤合集、安装器与创作工具链",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-14T11:02:03Z",
+    "images": [
+      "previews3/xiaoyao_black-whale.jpg",
+      "previews3/xiaoyao_great-wall-beacon.jpg",
+      "previews3/xiaoyao_great-wall-snow.jpg",
+      "previews3/xiaoyao_great-wall-sunrise.jpg",
+      "previews3/xiaoyao_ocean.jpg",
+      "previews3/xiaoyao_sky-lab.jpg"
+    ],
+    "accent": "#1f9c8c"
+  },
+  {
+    "id": "touhou-hakurei",
+    "repo": "xiake595/touhou-hakurei",
+    "url": "https://github.com/xiake595/touhou-hakurei",
+    "stars": 17,
+    "license": "other",
+    "description": "灵梦（Reimu）·博丽神社（东方Project）美化版皮肤：神社昼夜实景背景、灵梦立绘",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-15T07:26:00Z",
+    "images": [
+      "previews2/touhou-hakurei.jpg",
+      "previews3/touhou_1.jpg",
+      "previews3/touhou_2.jpg",
+      "previews3/touhou_3.jpg",
+      "previews3/touhou_4.jpg",
+      "previews3/touhou_5.jpg"
+    ],
+    "accent": "#d1495b"
+  },
+  {
+    "id": "dsh-theme-firefly",
+    "repo": "Liu-ZA-81/dsh-theme-firefly",
+    "url": "https://github.com/Liu-ZA-81/dsh-theme-firefly",
+    "stars": 5,
+    "license": "MIT",
+    "description": "崩坏星穹铁道「流萤」立绘+动态壁纸主题（含官方角色立绘，第三方IP）",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-18T18:14:12Z",
+    "images": [
+      "previews2/dsh-theme-firefly.jpg",
+      "previews3/firefly_1.jpg",
+      "previews3/firefly_2.jpg",
+      "previews3/firefly_3.jpg",
+      "previews3/firefly_4.jpg"
+    ],
+    "accent": "#c9a86a"
+  },
+  {
+    "id": "dsh-black-whale",
+    "repo": "147228/dsh-black-whale",
+    "url": "https://github.com/147228/dsh-black-whale",
+    "stars": 4,
+    "license": "other",
+    "description": "黑鲸实验室主题：官网黑鲸 × 夕小瑶 IP",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-13T17:29:57Z",
+    "images": [
+      "previews2/dsh-black-whale.jpg",
+      "previews3/black-whale_2.jpg",
+      "previews3/black-whale_3.jpg",
+      "previews3/black-whale_4.jpg"
+    ],
+    "accent": "#5b6b9e"
+  },
+  {
+    "id": "dsh-naiwa-theme",
+    "repo": "DevourerM/dsh-naiwa-theme",
+    "url": "https://github.com/DevourerM/dsh-naiwa-theme",
+    "stars": 3,
+    "license": "MIT",
+    "description": "奶蛙主题（作者注明素材来自互联网，来源不明）",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-14T14:11:53Z",
+    "images": [
+      "previews2/dsh-naiwa-theme.jpg"
+    ],
+    "accent": "#5cb85c"
+  },
+  {
+    "id": "maid-atelier-ui-bundle",
+    "repo": "flaricy/maid-atelier-ui-bundle",
+    "url": "https://github.com/flaricy/maid-atelier-ui-bundle",
+    "stars": 3,
+    "license": "other",
+    "description": "Maid Atelier 主题 + 实用文件/预览/Git/终端侧面板",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-15T14:09:15Z",
+    "images": [
+      "previews2/maid-atelier-ui-bundle.jpg",
+      "previews3/maid-bundle_1.jpg",
+      "previews3/maid-bundle_2.jpg"
+    ],
+    "accent": "#c5a468"
+  },
+  {
+    "id": "dsh-skin-amis",
+    "repo": "wanzhiwei5/dsh-skin-amis",
+    "url": "https://github.com/wanzhiwei5/dsh-skin-amis",
+    "stars": 2,
+    "license": "none",
+    "description": "鸣潮爱弥斯主题皮肤：粉白配色+赛博霓虹装饰（含官方角色立绘，第三方IP）",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-14T10:05:51Z",
+    "images": [
+      "previews2/dsh-skin-amis.jpg",
+      "previews3/skin-amis_2.jpg"
+    ],
+    "accent": "#ff6bcb"
+  },
+  {
+    "id": "genshin-odette-skin-dsh",
+    "repo": "lkdx0220/Genshin-odette-skin-dsh",
+    "url": "https://github.com/lkdx0220/Genshin-odette-skin-dsh",
+    "stars": 0,
+    "license": "none",
+    "description": "原神奥黛塔主题皮肤（含官方角色立绘，第三方IP）",
+    "category": "anime",
+    "verified": true,
+    "lastUpdated": "2026-08-18T01:59:12Z",
+    "images": [
+      "previews2/genshin-odette-skin-dsh.jpg"
+    ],
+    "accent": "#6fb8e0"
+  },
+  {
+    "id": "xp",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "Windows XP (Luna)：蓝窗口条、绿色开始按钮、Bliss 蓝天桌面",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/xp-light.jpg",
+      "previews/xp-dark.jpg"
+    ],
+    "accent": "#316ac5"
+  },
+  {
+    "id": "blue-fantasy",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "蓝色幻想：鲸鱼插画背景，靛蓝调色板",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/blue-fantasy-light.jpg",
+      "previews/blue-fantasy-dark.jpg"
+    ],
+    "accent": "#4a5fa8"
+  },
+  {
+    "id": "dragon-heir",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "龙的传人：朱砂龙印，万里长城双主题",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/dragon-heir-light.jpg",
+      "previews/dragon-heir-dark.jpg"
+    ],
+    "accent": "#c3272b"
+  },
+  {
+    "id": "harbor",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "夕港：暮光蓝港，日落橙辉",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/harbor-dark.jpg"
+    ],
+    "accent": "#ff9d5c"
+  },
+  {
+    "id": "matrix",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "Matrix 骇客帝国：墨绿暗色，数字雨",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/matrix-light.jpg",
+      "previews/matrix-dark.jpg"
+    ],
+    "accent": "#00e676"
+  },
+  {
+    "id": "miku",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "初音未来·电子歌姬：蓝紫双马尾，音符波形",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/miku-light.jpg",
+      "previews/miku-dark.jpg"
+    ],
+    "accent": "#2e9bff"
+  },
+  {
+    "id": "minecraft",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "Minecraft 方块世界：动态全景天空盒，方块按钮",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/minecraft-light.jpg",
+      "previews/minecraft-dark.jpg"
+    ],
+    "accent": "#7cbd4b"
+  },
+  {
+    "id": "trading",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "交易终端：实时行情跑马灯，红涨绿跌",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/trading-light.jpg",
+      "previews/trading-dark.jpg"
+    ],
+    "accent": "#f23645"
+  },
+  {
+    "id": "whale-mom",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "鲸鱼妈妈：深海鲸鱼妈妈与幼崽画作，金线点缀",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/whale-mom-light.jpg",
+      "previews/whale-mom-dark.jpg"
+    ],
+    "accent": "#d9a53c"
+  },
+  {
+    "id": "whale-song",
+    "repo": "zhu1090093659/dsh-web-ui",
+    "url": "https://github.com/zhu1090093659/dsh-web-ui",
+    "stars": 4724,
+    "license": "Apache-2.0",
+    "description": "鲸吟：深海鲸语女神背景，冰蓝海洋调色板",
+    "category": "bundle",
+    "verified": true,
+    "local": true,
+    "images": [
+      "previews/whale-song-light.jpg",
+      "previews/whale-song-dark.jpg"
+    ],
+    "accent": "#4d8fd4"
+  },
+  {
+    "id": "dsh-liang-skin",
+    "repo": "kingOfSoySauce/dsh-liang-skin",
+    "url": "https://github.com/kingOfSoySauce/dsh-liang-skin",
+    "stars": 106,
+    "license": "none",
+    "description": "滑动变祖：拖动推理强度滑块，梁文锋肖像跨 30 个阶段实时形变，0-30 强度轴对应模型推理等级",
+    "category": "anime",
+    "verified": true,
+    "images": [
+      "previews4/dsh-liang-skin_1.jpg",
+      "previews4/dsh-liang-skin_2.gif"
+    ],
+    "accent": "#1656f5"
+  }
+]
